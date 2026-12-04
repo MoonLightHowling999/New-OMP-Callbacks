@@ -1,5 +1,5 @@
 # New-OMP-Callbacks
-Custom callbacks that the gamemode FurrAndreas relies on.
+New custom callbacks!
 
 Originally by **Emmet_**, updated for Open.MP compatibility 
 
