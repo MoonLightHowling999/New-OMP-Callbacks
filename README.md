@@ -64,7 +64,7 @@ GetConnectedTime(playerid)
 ## For sampctl users
 Add to your `pawn.json` dependencies:
 ```json
-"MoonLightHowling999/FurrAndreas-OMP-Callbacks"
+"MoonLightHowling999/New-OMP-Callbacks"
 ```
 Then run: `sampctl ensure`
 
